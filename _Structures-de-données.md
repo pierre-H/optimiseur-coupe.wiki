@@ -1,0 +1,1 @@
+Doc des structures de données crées.
