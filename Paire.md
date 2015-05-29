@@ -4,5 +4,8 @@ Il s'agit de l'association d'une longueur de tronçon, et de sa position dans la
 # Méthodes
     double Paire::getLongueur();
 Renvoie la longueur.
+
+***
+
     int Paire::getPos();
 Renvoie la position
