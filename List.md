@@ -7,7 +7,7 @@ Les fonctionnalités que propose cette structure de données sont également ada
 # Création
 Utiliser la fonction : 
 
-    [[List|List]] * createSortedList (List * l, double tab []);
+    List * createSortedList (List * l, double tab []);
 
 Qui renvoie un pointeur sur la [[List|List]] créée. L'argument l est la [[List|List]] à remplir et tab un tableau de double.
 
