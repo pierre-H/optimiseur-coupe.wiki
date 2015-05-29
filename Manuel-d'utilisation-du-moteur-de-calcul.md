@@ -20,8 +20,8 @@ Voici les résultats accessibles à partir de l'objet MoteurCalculs créé préc
 
 2. la liste des barres disponibles via la méthode **[[List|List]] * getBarres()**. Est vide si toutes les barres de départ ont été utilisées (à vérifier avec la méthode **empty()**)
             
-3. Les combinaisons retenues pour chaque barre via la méthode **std::list<Combinaison> getResultatFinal()**
-Utiliser la méthode **Combinaison::affiche()** qui affiche tout ce qu'il faut sur une barre
+3. Les combinaisons retenues pour chaque barre via la méthode **std::list<[[Combinaison|Combinaison]]> getResultatFinal()**
+Utiliser la méthode **[[Combinaison|Combinaison]]::affiche()** qui affiche tout ce qu'il faut sur une barre
 
 #Notes
 
