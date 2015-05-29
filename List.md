@@ -14,5 +14,4 @@ Qui renvoie un pointeur sur la [[List|List]] créée. L'argument l est la [[List
 # Méthodes
     double getPremier ()const;
 Renvoie le premier élément.
-
-Etc...
+***
