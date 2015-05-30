@@ -1,7 +1,7 @@
 # Description
 Il s'agit d'une liste de [[Paire|Paire]], qui représente une des combinaisons possibles de tronçons sur une certaine barre, associé d'un rendement de la coupe.
 
-# Méthodes
+# Méthodes d'accès
 `double getRendement();`
 
 Renvoie le rendement
