@@ -15,7 +15,7 @@ Utiliser la fonction :
 
 Qui renvoie un pointeur sur la [[List|List]] créée. L'argument l est la [[List|List]] à remplir et tab un tableau de double.
 
-# Méthodes
+# Méthodes d'accès
     double getPremier ()const;
 Renvoie le premier élément.
 ***
